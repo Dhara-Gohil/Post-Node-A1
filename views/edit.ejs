@@ -1,0 +1,19 @@
+<body class="container mt-5">
+    <h2>Edit Course</h2>
+    <form action="/edit/<%= course.id %>" method="POST" class="col-md-6">
+        <div class="mb-3">
+            <label>Course Name</label>
+            <input type="text" name="name" value="<%= course.name %>" class="form-control" required>
+        </div>
+        <div class="mb-3">
+            <label>Duration</label>
+            <input type="text" name="duration" value="<%= course.duration %>" class="form-control" required>
+        </div>
+        <div class="mb-3">
+            <label>Fees</label>
+            <input type="number" name="fees" value="<%= course.fees %>" class="form-control" required>
+        </div>
+        <button type="submit" class="btn btn-primary">Update Course</button>
+        <a href="/" class="btn btn-secondary">Cancel</a>
+    </form>
+</body>
